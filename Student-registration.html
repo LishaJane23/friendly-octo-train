@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.h2 {
+    background-color: green;
+    color: white;
+    padding-top: 4px;
+    padding-left: 4px;
+}
+select {
+    padding-right: 100px;
+}
+table {
+    border: 3px solid black;
+    border-collapse: collapse;
+}
+td {
+    padding: 5px;
+}
+</style>
+</head>
+<body>
+<form>
+<table align="center">
+<tr>
+<td colspan="2"><h1 align="center">Student Registration</h1></td>
+</tr>
+<tr>
+<td align="right" colspan="2">Location: Mangalore</td>
+</tr>
+<tr>
+<td align="right" colspan="2">2025-01-11</td>
+</tr>
+<tr>
+<td class="h2" colspan="2">Student Data</td>
+</tr>
+<tr>
+<td align="right">Name:</td>
+<td align="left"><input type="text" name="name"></td>
+</tr>
+<tr>
+<td align="right">Surname:</td>
+<td align="left"><input type="text" name="surname"></td>
+</tr>
+<tr>
+<td align="right">Date of Birth:</td>
+<td align="left"><input type="date" name="dob"></td>
+</tr>
+<tr>
+<td align="right">Sex:</td>
+<td>
+Male <input type="radio" name="sex" value="Male">
+Female <input type="radio" name="sex" value="Female">
+</td>
+</tr>
+<tr>
+<td align="right">Phone:</td>
+<td align="left"><input type="text" name="phone"></td>
+</tr>
+<tr>
+<td align="right">Address:</td>
+<td><textarea name="address"></textarea></td>
+</tr>
+<tr>
+<td align="right">10<sup>th</sup> Marks Card:</td>
+<td><input type="file" name="tenth"></td>
+</tr>
+<tr>
+<td align="right">12<sup>th</sup> Marks Card:</td>
+<td><input type="file" name="twelfth"></td>
+</tr>
+<tr>
+<td align="right">Course:</td>
+<td>
+<select name="course">
+<option>BSC</option>
+<option>BCA</option>
+<option>BCom</option>
+<option>BBA</option>
+</select>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<input type="checkbox" name="terms"> I agree to <a href="#">terms and conditions</a>
+</td>
+</tr>
+<tr>
+<td align="right"><input type="reset" value="Reset"></td>
+<td align="left"><input type="submit" value="Register"></td>
+</tr>
+</table>
+</form>
+</body>
+</html>
